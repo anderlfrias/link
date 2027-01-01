@@ -9,7 +9,7 @@
 
 # La imagen base va fijada por digest para que el mismo commit construya siempre lo mismo.
 # Dependabot (docker) actualiza el tag y el digest juntos.
-FROM public.ecr.aws/docker/library/node:24-bookworm-slim@sha256:d6aa754f16b3197301076f047b5def2f02ea1dbbc2ca920407d46d7ec7f87b20 AS base
+FROM public.ecr.aws/docker/library/node:26-bookworm-slim@sha256:91800df00693b328158b9ed5ed77eb28d63afdba500fed37789eed57dc17e214 AS base
 # openssl: lo necesita el schema engine de Prisma para aplicar migraciones.
 RUN apt-get update \
   && apt-get install -y --no-install-recommends openssl ca-certificates \
